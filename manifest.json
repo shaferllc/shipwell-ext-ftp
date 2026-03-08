@@ -1,0 +1,6 @@
+{
+  "id": "ftp",
+  "name": "FTP",
+  "version": "1.0.0",
+  "description": "Connect to an FTP server to browse and transfer files."
+}
